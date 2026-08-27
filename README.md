@@ -61,5 +61,6 @@ Desarrollado durante prácticas profesionales en el **INAOE**, Laboratorio de Il
 
 ## Contacto
 
-- martinezromerojesus1@gmail.com
+- martinezromelisus@gmail.com
+- 2225338336
 - Acajete, Puebla, México · Disponible para trabajo remoto, presencial o reubicación
